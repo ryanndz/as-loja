@@ -1,0 +1,85 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Fone de Ouvido Bluetooth",
+      "descricao": "Fone intra-auricular sem fio, com ímã nas pontas e bateria de até 12 horas.",
+      "preco": 199.9,
+      "imagem": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+      "estoque": 12,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": 2,
+      "nome": "Headphone Sem Fio",
+      "descricao": "Headphone over-ear com cancelamento de ruído ativo e almofadas confortáveis.",
+      "preco": 2899,
+      "imagem": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+      "estoque": 0,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": 3,
+      "nome": "Notebook 14 Polegadas",
+      "descricao": "Notebook conversível com tela touch, 16GB de RAM e SSD de 512GB.",
+      "preco": 4599,
+      "imagem": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp",
+      "estoque": 2,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": 4,
+      "nome": "Camiseta Gamer",
+      "descricao": "Camiseta 100% algodão com estampa, na cor preta.",
+      "preco": 59.9,
+      "imagem": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp",
+      "estoque": 30,
+      "categoria": "Roupas"
+    },
+    {
+      "id": 5,
+      "nome": "Camisa Xadrez",
+      "descricao": "Camisa de manga longa em flanela, ótima para o inverno.",
+      "preco": 129.9,
+      "imagem": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp",
+      "estoque": 1,
+      "categoria": "Roupas"
+    },
+    {
+      "id": 6,
+      "nome": "Óculos de Sol",
+      "descricao": "Óculos de sol com proteção UV400 e armação leve.",
+      "preco": 149.9,
+      "imagem": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp",
+      "estoque": 15,
+      "categoria": "Acessórios"
+    },
+    {
+      "id": 7,
+      "nome": "Luminária de Mesa",
+      "descricao": "Luminária com cúpula de tecido, ideal para mesa de cabeceira.",
+      "preco": 119,
+      "imagem": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+      "estoque": 8,
+      "categoria": "Casa"
+    },
+    {
+      "id": 8,
+      "nome": "Relógio Pulseira de Couro",
+      "descricao": "Relógio analógico com pulseira de couro marrom e resistência à água.",
+      "preco": 349.9,
+      "imagem": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+      "estoque": 5,
+      "categoria": "Acessórios"
+    },
+    {
+      "id": 9,
+      "nome": "Mochila para Notebook",
+      "descricao": "Mochila resistente à água com compartimento para notebook de até 15,6 polegadas.",
+      "preco": 179.9,
+      "imagem": "https://link-quebrado.exemplo/mochila.jpg",
+      "estoque": 6,
+      "categoria": "Acessórios"
+    }
+  ]
+}

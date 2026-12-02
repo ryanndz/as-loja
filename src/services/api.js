@@ -1,0 +1,2 @@
+// endereço da API fica só aqui, os componentes nao montam URL
+export const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
