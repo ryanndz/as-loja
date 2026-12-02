@@ -3,7 +3,7 @@ import { useRef, useState } from 'react';
 const VAZIO = { nome: '', descricao: '', preco: '', imagem: '', estoque: '', categoria: '' };
 
 // ordem dos campos na tela, usada pra saber qual é o primeiro com erro
-const ORDEM_CAMPOS = ['nome', 'descricao', 'preco', 'imagem', 'estoque'];
+const ORDEM_CAMPOS = ['nome', 'descricao', 'preco', 'estoque', 'imagem'];
 
 function validar(valores) {
   const erros = {};

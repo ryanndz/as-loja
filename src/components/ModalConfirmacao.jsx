@@ -3,15 +3,31 @@ import { useEffect, useRef } from 'react';
 // modal simples pra confirmar a exclusão (no lugar do window.confirm)
 function ModalConfirmacao({ titulo, mensagem, onConfirmar, onCancelar }) {
   const botaoCancelar = useRef(null);
+  const botaoConfirmar = useRef(null);
 
-  // quando abre, o foco vai pro Cancelar (mais seguro)
+  // quando abre, o foco vai pro Cancelar (mais seguro).
+  // quando fecha, o foco volta pro botão que abriu o modal (o Excluir)
   useEffect(() => {
+    const anterior = document.activeElement;
     botaoCancelar.current.focus();
+    return () => {
+      if (anterior) anterior.focus();
+    };
   }, []);
 
   useEffect(() => {
     function apertouTecla(e) {
       if (e.key === 'Escape') onCancelar();
+
+      // o Tab não sai do modal: só alterna entre os dois botões
+      if (e.key === 'Tab') {
+        e.preventDefault();
+        if (document.activeElement === botaoCancelar.current) {
+          botaoConfirmar.current.focus();
+        } else {
+          botaoCancelar.current.focus();
+        }
+      }
     }
     document.addEventListener('keydown', apertouTecla);
     return () => document.removeEventListener('keydown', apertouTecla);
@@ -36,7 +52,7 @@ function ModalConfirmacao({ titulo, mensagem, onConfirmar, onCancelar }) {
           <button ref={botaoCancelar} type="button" onClick={onCancelar} className="btn btn-secundario">
             Cancelar
           </button>
-          <button type="button" onClick={onConfirmar} className="btn btn-perigo">
+          <button ref={botaoConfirmar} type="button" onClick={onConfirmar} className="btn btn-perigo">
             Sim, excluir
           </button>
         </div>

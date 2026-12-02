@@ -53,7 +53,8 @@ function Carrinho() {
                   >
                     -
                   </button>
-                  <span className="w-8 text-center font-semibold" aria-label="Quantidade">
+                  <span className="w-8 text-center font-semibold" aria-live="polite">
+                    <span className="sr-only">Quantidade: </span>
                     {item.quantidade}
                   </span>
                   <button

@@ -60,13 +60,10 @@ function Detalhes() {
         <p className="text-3xl font-bold">{formatarPreco(produto.preco)}</p>
 
         <p className="text-sm">
-          {esgotado ? (
-            <span className="inline-block bg-red-600 text-white font-bold uppercase px-2 py-1 rounded">Esgotado</span>
-          ) : (
-            <>
-              Estoque: <strong>{produto.estoque}</strong> {produto.estoque === 1 ? 'unidade' : 'unidades'}
-              {noCarrinho > 0 && <> ({noCarrinho} no carrinho)</>}
-            </>
+          Estoque: <strong>{produto.estoque}</strong> {produto.estoque === 1 ? 'unidade' : 'unidades'}
+          {noCarrinho > 0 && <> ({noCarrinho} no carrinho)</>}
+          {esgotado && (
+            <span className="ml-2 inline-block bg-red-600 text-white font-bold uppercase px-2 py-1 rounded">Esgotado</span>
           )}
         </p>
 

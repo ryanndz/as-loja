@@ -220,7 +220,7 @@ Se tiver erro, o envio é bloqueado, a mensagem aparece embaixo do campo (com `r
 - Toda imagem tem `alt` com o nome do produto
 - Foco do teclado visível (`focus-visible:ring`) e tudo acessível com Tab
 - Mensagens de erro e de estoque com `role="alert"`, e campos com erro com `aria-invalid`
-- O modal de exclusão usa `role="alertdialog"`, o foco começa no botão Cancelar e fecha com Esc
+- O modal de exclusão usa `role="alertdialog"`, o foco começa no botão Cancelar, o Tab não sai do modal, fecha com Esc e, ao fechar, o foco volta para o botão Excluir
 - Grid de produtos com 1 coluna no celular, 2 no tablet, 3 ou 4 no desktop. Testado em 375px, 768px e 1280px.
 
 ---
