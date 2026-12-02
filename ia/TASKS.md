@@ -10,11 +10,11 @@ _(nada no momento)_
 
 ## A fazer: entrega
 
-- [ ] Criar o repositório no GitHub e enviar o código (`git remote add origin ...` + `git push`). Hoje não há remote configurado. (9.1)
-- [ ] Se o repositório for privado, adicionar o professor como colaborador. (9.1)
-- [ ] Enviar o link no ambiente da disciplina. (9.1)
-- [ ] Revisar a seção "Uso de ferramentas de IA" do README e deixá-la com as próprias palavras. Há um comentário `<!-- Ryan: revise... -->` marcando o trecho. (7)
-- [ ] Clonar o projeto numa pasta nova e rodar seguindo só o README. (9.2)
+- [ ] Enviar o link https://github.com/ryanndz/as-loja no ambiente da disciplina. (9.1)
+- [x] Seção "Uso de ferramentas de IA" do README revisada, sem o comentário de rascunho, incluindo a revisão final e a pasta `ia/`. (7)
+- [x] Criar o repositório no GitHub e enviar o código: https://github.com/ryanndz/as-loja, branch `master`. (9.1)
+- [x] Professor como colaborador: não é preciso, porque o repositório é público. (9.1)
+- [x] Clonar o projeto numa pasta nova e rodar seguindo só o README: `npm install`, `npm run server` e `npm run dev` funcionaram, sem `.env`. (9.2)
 
 ## A fazer: opcionais (extra, até 0,5 ponto; hoje há 0,2)
 
@@ -67,7 +67,7 @@ _(nada no momento)_
 - [x] API desligada
 - [x] Tela de celular
 - [x] Todas as capturas no README
-- [ ] Instalação em pasta nova seguindo só o README (ver "A fazer")
+- [x] Instalação em pasta nova seguindo só o README
 
 ### Opcionais
 - [x] Busca, filtro e ordenação (0,1)

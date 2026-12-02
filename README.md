@@ -291,16 +291,22 @@ Separei todas as chamadas da API em `services` e criei o hook `useFetch` pra nã
 
 ## Uso de ferramentas de IA
 
-<!-- Ryan: revise esta seção e deixe com as suas palavras, dizendo exatamente pra que você usou. -->
+Usei o **Claude** (da Anthropic), pela extensão Claude Code no VS Code, como assistente de código.
 
-Usei o **Claude (Anthropic)** como assistente de código durante o desenvolvimento, principalmente para:
+**Durante o desenvolvimento**, pra:
 
 - tirar dúvidas sobre React Router 7 e Tailwind 4 (configuração do plugin do Vite e do modo escuro);
 - ajudar a estruturar o Context do carrinho e a regra de sincronizar o estoque depois da edição;
 - revisar o formulário de validação e a parte de acessibilidade;
 - ajudar a escrever esta documentação e tirar as capturas de tela.
 
-Revisei e testei todo o código entregue e consigo explicar cada parte.
+**Na revisão final**, pra:
+
+- conferir o projeto item por item contra o enunciado. Dessa revisão saíram algumas correções: o foco no formulário passou a seguir a ordem da tela (o Estoque vem antes da URL da imagem), os Detalhes de produto esgotado passaram a mostrar o estoque, o Tab ficou preso dentro do modal de exclusão e a quantidade no carrinho ganhou um texto pra leitor de tela;
+- testar essas correções num navegador automatizado, com a API ligada e desligada, e testar a instalação do zero numa pasta nova seguindo só este README;
+- organizar a pasta `ia/`, com as instruções pra assistentes de IA (`AGENTS.md`), a lista de tarefas, o histórico das sessões e o registro das decisões técnicas.
+
+Revisei e testei todo o código entregue.
 
 ---
 

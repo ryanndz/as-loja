@@ -13,6 +13,17 @@ Modelo:
 
 ---
 
+## 2026-12-02: Publicação no GitHub
+
+**Feito:**
+- Dois commits: correções da revisão (`6e3f97b`) e pasta `ia/` (`0a32b00`).
+- Remote `origin` = https://github.com/ryanndz/as-loja.git, push da branch `master`. O repositório é público.
+- Teste de "outra máquina": clone do GitHub numa pasta nova, `npm install` sem erros e sem vulnerabilidades, build ok, `npm run server` e `npm run dev` respondendo, sem `.env`. O `package-lock.json` traz os binários nativos de Windows, Mac e Linux.
+
+- Seção "Uso de ferramentas de IA" do README reescrita: separa o uso durante o desenvolvimento do uso na revisão final (correções, testes, pasta `ia/`).
+
+**Pendente:** enviar o link no ambiente da disciplina.
+
 ## 2026-12-02: Revisão geral contra o enunciado
 
 **Feito:**
